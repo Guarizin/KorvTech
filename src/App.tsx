@@ -370,12 +370,6 @@ export default function App() {
               >
                 Chamar no WhatsApp
               </a>
-              <a
-                className="btn btn-secondary"
-                href="korvtechservices@gmail.com"
-              >
-                Enviar e-mail
-              </a>
             </div>
           </div>
         </section>

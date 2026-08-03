@@ -189,7 +189,7 @@ Precisa de um site, sistema ou aplicativo? Vamos conversar!
 
 - 💼 **Empresa:** KorvTech
 - 🐙 **GitHub:** [@Guarizin](https://github.com/Guarizin)
-- 💬 **WhatsApp:** [Chamar agora](11994754350)
+- 💬 **WhatsApp:** [Chamar agora](5511994754350)
 - 📧 **E-mail:** korvtech-services@gmail.com
 
 ---
